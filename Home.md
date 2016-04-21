@@ -1,1 +1,2 @@
-Welcome to the consultas-WordPress wiki!
+Hellow Word!
+O que temos para hoje?
